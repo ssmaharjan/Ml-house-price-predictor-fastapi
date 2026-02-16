@@ -34,7 +34,7 @@ Prediction input fields:
 
 ## Setup
 
-From this folder (`ml-house-price-using-fastapi-excercise`):
+From this folder (`ml-house-price-fastapi`):
 
 ```bash
 python3 -m venv .venv
